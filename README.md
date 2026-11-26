@@ -1,4 +1,3 @@
-
 # React Registration Form
 
 A responsive registration form built with React, JavaScript, and CSS.
@@ -16,7 +15,7 @@ A responsive registration form built with React, JavaScript, and CSS.
 
 ## Screenshot
 
-![Registration Form](./screenshots/registration-form.png)
+![Registration Form](./Screenshots/registration-form.png)
 
 ## Technologies Used
 
@@ -32,6 +31,7 @@ Clone the repository:
 ```bash
 git clone https://github.com/Muhiadin-Yusuf/Simple-Registration-form.git
 ```
+
 cd Simple-Registration-form
 
 Install dependencies:
